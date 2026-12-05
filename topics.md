@@ -165,7 +165,7 @@
 ## agent 
 
 - [rlaope/oh-my-hermes](https://github.com/rlaope/oh-my-hermes) - ⚚ The ultrawork agent with AI coworkers wired into you
-- [micro/mu](https://github.com/micro/mu) - An open runtime for personal assistants.
+- [micro/mu](https://github.com/micro/mu) - A self-hosted personal workspace
 - [millionco/expect](https://github.com/millionco/expect) - Expect tests your agent's code in a real browser
 - [xataio/agent](https://github.com/xataio/agent) - AI agent expert in PostgreSQL
 
